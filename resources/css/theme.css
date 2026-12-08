@@ -1,0 +1,22 @@
+/* HireFlow identity: warm paper, deep forest green, apricot accent, editorial serif. */
+@theme {
+    --font-sans: 'Figtree', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Newsreader', ui-serif, Georgia, serif;
+
+    --color-paper: #f5f1e8;
+    --color-surface: #fffdf8;
+    --color-ink: #1d1c18;
+    --color-muted: #6e695d;
+    --color-line: #e5ddcc;
+    --color-brand: #1f4d3b;
+    --color-brand-ink: #ffffff;
+    --color-side: #15302a;
+    --color-side-ink: #eef0e8;
+    --color-apricot: #f2a65a;
+    --color-ok: #2e7d4f;
+    --color-warn: #a4620c;
+    --color-danger: #b0402f;
+
+    --radius-ui: 10px;
+    --radius-panel: 16px;
+}
